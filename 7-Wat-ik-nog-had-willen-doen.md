@@ -1,1 +1,1 @@
-.
+De volgende punten had ik nog willen doen:
