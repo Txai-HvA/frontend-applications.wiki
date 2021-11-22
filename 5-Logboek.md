@@ -1,6 +1,7 @@
 # Dag 1 (22 november)
 
-.
+Vandaag heb ik een start React project aangemaakt en een useState() geprobeerd om een div te tonen. Verder heb ik gekeken hoe ik de LastFM API implementeer in React, omdat de structuur natuurlijk anders is. Ik heb een mapje gemaakt voor de componenten en een .env file toegevoegd.
+
 
 # Dag 2 (23 november)
 
