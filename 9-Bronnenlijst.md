@@ -1,1 +1,3 @@
 Kitson, S. (2019, 22 april). Fetching and Displaying Scrobbled Data with React and the Last.fm API. Medium. Geraadpleegd op 22 november 2021, van https://medium.com/@samkitson/fetching-and-displaying-scrobbled-data-with-react-and-the-last-fm-api-28d048386da8
+
+Iterating & Rendering with Loops in React components - Thinkster. (z.d.). thinkster. Geraadpleegd op 22 november 2021, van https://thinkster.io/tutorials/iterating-and-rendering-loops-in-react
