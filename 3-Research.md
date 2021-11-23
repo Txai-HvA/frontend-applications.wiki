@@ -14,3 +14,9 @@ function FavoriteColor() {
 ```
 
 De eerste waarde, color, is de huidige state. De tweede waarde, setColor, is de functie die wordt gebruikt om de state bij te updaten.
+
+# useEffect()
+
+De functie die aan useEffect wordt doorgegeven, wordt uitgevoerd nadat de render op het scherm is gecommit.
+
+Standaard wordt useEffect na elke voltooide render uitgevoerd, maar je kunt ervoor kiezen ze alleen te activeren wanneer bepaalde waarden zijn gewijzigd. 
