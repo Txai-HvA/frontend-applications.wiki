@@ -5,7 +5,10 @@ Vandaag heb ik een start React project aangemaakt en een useState() geprobeerd o
 
 # Dag 2 (23 november)
 
-.
+Ik had een Filter component gemaakt, maar ik uiteindelijk die code toch in App.js geplaatst. Dit omdat ik de useStates van de filters nodig heb voor de TopArtists en TopSongs components. Tenslotte heb ik de wiki geupdate.
+
+Ik wil dat TopArtists en TopSongs components reloaden als de username veranderd wordt. Dat gebeurt ook, maar als er een onbekende username wordt ingevuld, dan spammed de fetch 404 errors.
+
 
 # Dag 3 (24 november)
 
