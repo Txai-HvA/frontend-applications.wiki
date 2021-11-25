@@ -12,11 +12,12 @@ Ik wil dat TopArtists en TopSongs components reloaden als de username veranderd 
 
 # Dag 3 (24 november)
 
-.
+Vandaag heb ik geprobeerd mijn barchart van frontend-data in dit project te zetten. Dit is nog niet gelukt.
 
 # Dag 4 (25 november)
 
-.
+Vandaag heb ik voor elkaar gekregen een piechart te implenteren in React.
+Uiteindelijk wil ik voor elkaar krijgen dat dit geupdate wordt aan de hand van de username.
 
 # Dag 5 (26 november)
 
