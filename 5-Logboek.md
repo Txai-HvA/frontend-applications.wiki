@@ -17,11 +17,11 @@ Vandaag heb ik geprobeerd mijn barchart van frontend-data in dit project te zett
 # Dag 4 (25 november)
 
 Vandaag heb ik voor elkaar gekregen een piechart te implenteren in React.
-Uiteindelijk wil ik voor elkaar krijgen dat dit geupdate wordt aan de hand van de username.
+Uiteindelijk wil ik voor elkaar krijgen dat dit geupdate wordt aan de hand van de ingevulde username.
 
 # Dag 5 (26 november)
 
-.
+Vandaag is het gelukt om de barchart toe te voegen. Probleem is nu wel dat de barchart en piechart niet direct inladen, terwijl de gegevens wel inladen als het console.log. Ook ik heb routing toegevoegd. Op de homepage kan de gebruiker zijn LastFM gebruikersnaam invullen, de hoeveelheid artiesten/liedjes per grafiek invullen en de luister periode. Zodra er op "Show stats" wordt geklikt, wordt er gelinkt naar "/usergraphs". Verder was het mogelijk letters in te vullen bij de limit input bij de filters. Dit was gek, omdat het type "numbers" is. Dit heb ik [gefixed](https://stackoverflow.com/questions/43067719/how-to-allow-only-numbers-in-textbox-in-reactjs).
 
 # Dag 6 (29 november)
 
