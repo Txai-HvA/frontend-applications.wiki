@@ -25,7 +25,11 @@ Vandaag is het gelukt om de barchart toe te voegen. Probleem is nu wel dat de ba
 
 # Dag 6 (29 november)
 
-.
+Door gebruik te maken van een setTimeout(), laden beide grafieken nu correct in. Ook had ik het probleem dat grafieken meer dan 1 keer werden ingeladen. 
+Dit heb ik opgelost door .remove() te gebruiken.
+
+Bij frontend-data kreeg ik feedback dat de kleuren die ik gebruikte in mijn grafieken eigenlijk geen betekenis hadden. Ik heb dus gebruik gemaakt van de [color-hash package](https://github.com/zenozeng/color-hash), die een kleur genereert op basis van een string. 
+Voor de tekst op de grafiek worden deze hex codes [geinvert](https://stackoverflow.com/questions/35969656/how-can-i-generate-the-opposite-color-according-to-current-color). Verder heb ik de wiki geupdate en de styling aangepast.
 
 # Dag 7 (30 november)
 
