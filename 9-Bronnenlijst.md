@@ -9,3 +9,7 @@ Strict Mode –. (z.d.). React. Geraadpleegd op 29 november 2021, van https://re
 GeeksforGeeks. (2021, 21 oktober). ReactJS | Router. Geraadpleegd op 29 november 2021, van https://www.geeksforgeeks.org/reactjs-router/
 
 Z. (z.d.-b). GitHub - zenozeng/color-hash: Generate color based on the given string (using HSL color space and SHA256). GitHub. Geraadpleegd op 29 november 2021, van https://github.com/zenozeng/color-hash
+
+How can I generate the opposite color according to current color? (2016, 13 maart). Stack Overflow. Geraadpleegd op 29 november 2021, van https://stackoverflow.com/questions/35969656/how-can-i-generate-the-opposite-color-according-to-current-color
+
+
