@@ -3,3 +3,9 @@ Kitson, S. (2019, 22 april). Fetching and Displaying Scrobbled Data with React a
 Iterating & Rendering with Loops in React components - Thinkster. (z.d.). thinkster. Geraadpleegd op 22 november 2021, van https://thinkster.io/tutorials/iterating-and-rendering-loops-in-react
 
 How to allow only numbers in textbox in reactjs? (2017, 28 maart). Stack Overflow. Geraadpleegd op 26 november 2021, van https://stackoverflow.com/questions/43067719/how-to-allow-only-numbers-in-textbox-in-reactjs
+
+Strict Mode –. (z.d.). React. Geraadpleegd op 29 november 2021, van https://reactjs.org/docs/strict-mode.html
+
+GeeksforGeeks. (2021, 21 oktober). ReactJS | Router. Geraadpleegd op 29 november 2021, van https://www.geeksforgeeks.org/reactjs-router/
+
+Z. (z.d.-b). GitHub - zenozeng/color-hash: Generate color based on the given string (using HSL color space and SHA256). GitHub. Geraadpleegd op 29 november 2021, van https://github.com/zenozeng/color-hash
