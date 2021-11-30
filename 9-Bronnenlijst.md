@@ -12,4 +12,4 @@ Z. (z.d.-b). GitHub - zenozeng/color-hash: Generate color based on the given str
 
 How can I generate the opposite color according to current color? (2016, 13 maart). Stack Overflow. Geraadpleegd op 29 november 2021, van https://stackoverflow.com/questions/35969656/how-can-i-generate-the-opposite-color-according-to-current-color
 
-
+Positive Number to Negative Number in JavaScript? (2011, 6 april). Stack Overflow. Geraadpleegd op 30 november 2021, van https://stackoverflow.com/questions/5574144/positive-number-to-negative-number-in-javascript
