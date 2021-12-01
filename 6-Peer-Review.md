@@ -21,7 +21,7 @@ Documentatie:
 ## Feedback van [Jordy](https://github.com/sahitj001/frontend-applications)
 
 - [x] gitignore -> git ignore netjes opgezet
-- [ ] link to live demo on github pages -> nog niet gedaan
+- [x] link to live demo on github pages -> nog niet gedaan
 - [ ] description -> vrij korte beschrijving over jouw project, misschien ook meer vertellen over wat je tijdens front-end applications zal doen.
 - [ ] concept -> maak het meer visueel, voeg foto's toe. Wel een kort en krachtige beschrijving!
 - [ ] image -> is er niet
