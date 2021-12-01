@@ -1,9 +1,58 @@
 # Gekregen Feedback
 
+## Feedback van [Maylinn](https://github.com/MaylinnK/Front-end-applications)
+
+Code:
+
+-Je kunt de 'my-app' folder ook weglaten, zo hoef je niet meerdere readme's te schrijven en hoeft een gebruiker niet terug gaan om hem te lezen.
+
+-De .css bestanden zijn geen components, dus hier kun je beter een aparte styles map voor maken.
+
++De code is verder duidelijk beschreven in comments.
+
+Documentatie:
+
+-Misschien nog een afbeelding in de Readme zetten.
+
+-Je kunt een extra pagina toevoegen met problemen waar je tegenaan liep. Hoe heb je deze opgelost en welke conclusie kun je hier uit trekken. Als een soort reflectie.
+
+-Extra pagina over deployment. Waarmee heb je je app gedeployed en waarom.
+
+## Feedback van [Jordy](https://github.com/sahitj001/frontend-applications)
+
+- [x] gitignore -> git ignore netjes opgezet
+- [ ] link to live demo on github pages -> nog niet gedaan
+- [ ] description -> vrij korte beschrijving over jouw project, misschien ook meer vertellen over wat je tijdens front-end applications zal doen.
+- [ ] concept -> maak het meer visueel, voeg foto's toe. Wel een kort en krachtige beschrijving!
+- [ ] image -> is er niet
+- [ ] link to example used to build visualization -> moet nog toegevoegd worden
+- [ ] data used (what's done with invalid and empty values?) -> moet nog toegevoegd worden
+- [ ] (link to) functional pattern
+- [x] plagiarism and acknowledgements -> aanwezig!
+
+**Rubric**
+
+_Application of subject matter_
+Views go beyond an example or tutorial: there are demonstrable additions like routing or creating data. 7-8
+
+Je maakt gebruik van verschillende views. Verder maak je ook gebruik van routing! De data kan ingelezen worden en die zie ik terug op de UI.
+
+_Quality_
+Code style is consistent; code and project are partially documented. 3-4
+
+Je mist nog documentatie op sommige vlakken. Maar dat wist je al en dat ga je nog aanpassen.
+
+_Process_
+Choices are evaluated and documented; progress is demonstrated; Peer feedback requested & given. 5-6
+
+Je hebt een dagelijks logboek bijgehouden en dat werkt prima. Misschien meer visueel maken. Laat zien wat je gemaakt hebt door screenshots te laten zien of quote code waar je die dag mee trots bent.
+
+Al in al wel een heel nice dataviz gemaakt met coole API's! Wel nog even werken aan jouw documentatie.
+
 
 # Gegeven Feedback
 
-## Feedback voor Maylinn
+## Feedback voor [Maylinn](https://github.com/MaylinnK/Front-end-applications)
 
 **Gitignore:** Aanwezig
 
@@ -37,7 +86,7 @@ Overal wordt netjes ingespringt en de code is leesbaar. Functie namen zijn duide
 
 **Process:** Wiki moet nog aangevuld worden.
 
-## Feedback voor Jordy
+## Feedback voor [Jordy](https://github.com/sahitj001/frontend-applications)
 
 **Gitignore:** Aanwezig
 
