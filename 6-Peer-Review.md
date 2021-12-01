@@ -23,9 +23,9 @@ Documentatie:
 - [x] gitignore -> git ignore netjes opgezet
 - [x] link to live demo on github pages -> nog niet gedaan
 - [ ] description -> vrij korte beschrijving over jouw project, misschien ook meer vertellen over wat je tijdens front-end applications zal doen.
-- [ ] concept -> maak het meer visueel, voeg foto's toe. Wel een kort en krachtige beschrijving!
-- [ ] image -> is er niet
-- [ ] link to example used to build visualization -> moet nog toegevoegd worden
+- [X] concept -> maak het meer visueel, voeg foto's toe. Wel een kort en krachtige beschrijving!
+- [X] image -> is er niet
+- [X] link to example used to build visualization -> moet nog toegevoegd worden
 - [ ] data used (what's done with invalid and empty values?) -> moet nog toegevoegd worden
 - [ ] (link to) functional pattern
 - [x] plagiarism and acknowledgements -> aanwezig!
