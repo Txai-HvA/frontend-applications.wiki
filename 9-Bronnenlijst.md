@@ -17,3 +17,5 @@ Mojeed, I. (2021, 5 oktober). Using localStorage with React Hooks. LogRocket Blo
 Positive Number to Negative Number in JavaScript? (2011, 6 april). Stack Overflow. Geraadpleegd op 30 november 2021, van https://stackoverflow.com/questions/5574144/positive-number-to-negative-number-in-javascript
 
 Accessible Color Palette. (z.d.). Accessible Colour Contrast. Geraadpleegd op 30 november 2021, van http://www.sussex.ac.uk/tel/resource/tel_website/accessiblecontrast/?q=FFFFFF%7E003b49%7E1d4289%7E94a596%7Ee56db1%7Ed3273e%7E00bfb2%7Ed6d2c4%7Effc845%7Edc582a%7E41b6e6%7E1b365d%7Ebe84a3%7E5d3754%7E7da1c4%7Ef2c75c%7Ed0d3d4%7E007a78%7E000000
+
+V. (z.d.-b). Treating warnings as errors because process.env.CI = true. · Discussion #5566 · vercel/vercel. GitHub. Geraadpleegd op 1 december 2021, van https://github.com/vercel/vercel/discussions/5566
