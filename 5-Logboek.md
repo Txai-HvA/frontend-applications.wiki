@@ -39,11 +39,14 @@ Vandaag heb ik geprobeerd om de switch bij de barchart weg te werken. Ik heb gek
 
 Vandaag heb ik geprobeert mijn app te deployen via Netlify. Dit was niet gelukt, dus ik heb Vercel gebruikt en dat werkt [wel](https://frontend-applications-inky.vercel.app/). Ik had een issue, maar dat had ik [gefixed](https://github.com/vercel/vercel/discussions/5566). 
 
+Ik heb de functies TopArtists en TopSongs meer opgesplitst in losse functies. Ook ben ik begonnen aan een pop-up met artiesten info. Deze pop-up verschijnt zodra je op een artiest in de legenda klikt.
+
 Verder heb ik [feedback](https://github.com/Txai-HvA/frontend-applications/wiki/6-Peer-Review) gegeven en gekregen van Maylinn en Jordy. Aan de hand van de feedback heb ik:
 - alle files uit de my-app folder gehaald
 - css bestanden in de component map verplaatst naar een apart css mapje
 - Link naar de live demo in de about gezet 
-
+- Afbeelding (gifje) in mijn READ.ME gezet
+- Deployment pagine gemaakt
 
 # Dag 9 (2 december)
 
