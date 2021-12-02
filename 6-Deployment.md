@@ -1,4 +1,4 @@
-Ik heb gedeployed met Vercel. Hierbij had ik 1 issue. De build command moest blijkbaar [overschreven](https://github.com/vercel/vercel/discussions/5566) worden. Het deployen met Vercel is vrij simpel.
+Ik heb gedeployed met Vercel. Hierbij had ik 1 issue. De build command moest blijkbaar [overschreven](https://github.com/vercel/vercel/discussions/5566) worden. Het deployen met Vercel is vrij simpel en dat is ook de reden waarom ik er voor gekozen heb.
 
 Je logt in met je github en je kiest je repository. Vervolgens configureer je je project.
 
