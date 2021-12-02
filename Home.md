@@ -1,1 +1,1 @@
-Welcome to the frontend-applications wiki!
+Deze wiki bevat informatie over de opdracht en mijn concept. Het bevat research die ik heb gedaan en ik ga het hebben over de functies die ik heb geschreven. Tenslotte is er ook een dagelijkse logboek, een stukje over deployment, peer review en de bronnenlijst.
