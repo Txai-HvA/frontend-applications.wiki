@@ -1,5 +1,58 @@
 # React
 
+
+## Components
+
+Met componenten kan je de UI opsplitsen in onafhankelijke, herbruikbare delen en elk afzonderlijk stukje bekijken (React, 2021)
+
+In de code hieronder zijn bijvoorbeeld TopSongs en TopArtists components.
+
+```javascript
+import { TopArtists } from './components/LastFMData/TopArtists';
+import { TopSongs } from './components/LastFMData/TopSongs';
+
+return (
+    <div className="App">
+      <Header title="LastFM Data"/>
+     
+      <Routes>
+        <Route path="/" element={
+          <form className="filters">
+            <label>Show the top </label>
+            <input type="number" pattern="/[0-9]+/" placeholder="20" min="5" max="20" id="filterLimit" onChange={e => limitHandler(e)} value={isLimit}/> 
+            <label> favorite artists and songs from user </label>
+            <input type="text" id="filterUserName" placeholder="Your LastFM Username" onChange={e => userNameHandler(e)} value={isUserName}/>
+            <label> and genre </label>
+            <select name="filterGenre" id="filterGenre" onChange={e => genreHandler(e)} value={isGenre}>
+               {genres.map((d) => {
+                   return (<option value={d.value}>{d.text}</option>)
+               })}
+            </select>
+            <label> in the last </label>    
+            <select name="filterPeriod" id="filterPeriod" onChange={e => periodHandler(e)} value={isPeriod}>
+               {periods.map((d) => {
+                   return (<option value={d.value}>{d.text}</option>)
+               })}
+            </select>
+            <div>
+              <Link to="/userstats">Show user stats 📊</Link>
+            </div>
+        </form>
+        } />
+        <Route path="/userstats" element={
+          <div id="stats">
+            <h2><a href={`https://www.last.fm/user/${isUserName}`}>{isUserName}'s stats 📊</a></h2>
+            <TopSongs apiKey={process.env.REACT_APP_KEY} userName={isUserName} limit={isLimit} period={isPeriod}/>
+            <TopArtists apiKey={process.env.REACT_APP_KEY} userName={isUserName} genre={isGenre} limit={isLimit} period={isPeriod}/>
+          </div>
+          } />
+      </Routes>
+    </div>
+  );
+``` 
+
+
+
 ## useState()
 
 Met de useState Hook kunnen we de state in een function component volgen. State verwijst over het algemeen naar data of properties die in een applicatie moeten worden gevolgd. 
