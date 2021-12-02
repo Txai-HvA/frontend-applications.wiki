@@ -320,8 +320,11 @@ Verder heb ik [feedback](https://github.com/Txai-HvA/frontend-applications/wiki/
 
 # Dag 9 (2 december)
 
-.
+Vandaag heb ik de wiki en applicatie afgerond aan de hand van de feedback die ik heb gekregen en wat ik nog wilde en moest doen.
 
+De pop-up, die informatie geeft over een artiest, maakt gebruik van artist.getinfo methode. Het viel mij op dat er geen playcount is bij het ophalen van top artiesten van een genre (tag.getTopArtists), dat die geen playcount bevatten. Ik was van plan om de artist.getinfo methode te gebruiken om dat op te halen. Maar in het geval dat 20 artiesten worden opgehaald (artist.getinfo), worden er dus ook 20 extra API calls gemaakt (tag.getTopArtists). Dit kan natuurlijk niet en LastFM gaf ook snel aan dat ik over mijn Rate Limit was van API calls. Hetzelfde geldt voor de top tracks van een genre.
+
+In plaats van dat wordt er nu gekeken welke top artiesten van de gebruiker overeenkomen met de top artiesten van het aangegeven genre.
 
 # Dag 10 (3 december)
 
