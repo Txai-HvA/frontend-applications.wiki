@@ -88,3 +88,37 @@ De Link component wordt gebruikt om links naar verschillende routes te maken en 
   <Link to="/genrestats">Show genre stats</Link>
 </div>
 ```
+
+## localStorage
+
+localStorage is een van de 2 mechanismen van de web opslag van een browser. Met localStorage kunnen gebruikers data opslaan als key-value paren in de browser om later te gebruiken. Het andere mechanisme is sessionStorage, dat data in de browseropslag bewaart zolang het huidige browser tabblad actief is. In tegenstelling tot sessionStorage wist localStorage geen gegevens wanneer de browser wordt gesloten. Dit maakt het ideaal voor het bewaren van gegevens die niet gebonden zijn aan het huidige browsertabblad (Mojeed, 2021). 
+
+**useLocalStorage.js**
+
+```javascript
+function getStorageValue(key, defaultValue) {
+  // getting stored value
+  const saved = localStorage.getItem(key);
+  const initial = JSON.parse(saved);
+  return initial || defaultValue;
+}
+
+export const useLocalStorage = (key, defaultValue) => {
+  const [value, setValue] = useState(() => {
+    return getStorageValue(key, defaultValue);
+  });
+
+  useEffect(() => {
+    // storing input name
+    localStorage.setItem(key, JSON.stringify(value));
+  }, [key, value]);
+
+  return [value, setValue];
+};
+```
+
+**App.js**
+
+```javascript
+const [isLimit, setLimit] = useLocalStorage("limit", "5");
+```
