@@ -608,7 +608,7 @@ Deze functies zorgen ervoor dat de gegeven kleur geinvert. Dus als de hex wit is
         //Source https://stackoverflow.com/questions/35969656/how-can-i-generate-the-opposite-color-according-to-current-color
 ```
 
-## useStates 
+## App.js useStates 
 
 De useStates die ik gebruik met behulp van useLocalStorage (zie [Research](https://github.com/Txai-HvA/frontend-applications/wiki/3-Research)).
 
