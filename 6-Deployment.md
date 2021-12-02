@@ -8,7 +8,7 @@ Je overschrijft de build command, als dat nodig is.
 
 ![Build command overschrijven](https://i.gyazo.com/ef284fc403c2289aa1cc3b9aa58d0c16.png)
 
-Je geeft Environmental Variables op die staan in je .env.
+Je geeft Environmental Variables op die staan in je .env (die ik nodig heb voor de LastFM API) en deployed vervolgens de app.
 
 ![Environmental Variables](https://i.gyazo.com/f8d21f7c9d16b1ae6efaa005c67a73ce.png)
 
