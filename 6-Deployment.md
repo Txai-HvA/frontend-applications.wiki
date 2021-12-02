@@ -14,5 +14,5 @@ Je geeft Environmental Variables op die staan in je .env.
 
 Ik had ook geprobeert Netlify geprobeert, maar dat was niet gelukt.
 
-
+[Link naar mijn app op Vercel](https://frontend-applications-inky.vercel.app/)
 
