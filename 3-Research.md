@@ -23,8 +23,27 @@ De functie die aan useEffect wordt doorgegeven, wordt uitgevoerd nadat de render
 
 Standaard wordt useEffect na elke voltooide render uitgevoerd, maar je kunt ervoor kiezen ze alleen te activeren wanneer bepaalde waarden zijn gewijzigd.
 
+**Voorbeeld uit mijn code**
 
-
+```javascript
+    useEffect(() => {
+        fetch(`https://ws.audioscrobbler.com/2.0/?method=user.getTopArtists&user=${userName}&api_key=${apiKey}
+      &limit=${limit}&period=${period}&nowplaying=true&format=json`)
+            .then((response) => {
+                if (response.ok) {
+                    //Checks whether the HTTP response is okay
+                    return response.json(); //Extract the JSON from the response
+                }
+                throw new Error('error');
+            })
+            .then((data) => updateTopsingleArtistData(data))
+            .catch(() =>
+                updateTopsingleArtistData({
+                    error: 'Whoops! Something went wrong with Last.fm',
+                })
+            );
+    }, [apiKey, userName, limit, period]);
+```
 
 ## StrictMode 
 
